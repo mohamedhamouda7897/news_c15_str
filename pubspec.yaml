@@ -1,0 +1,36 @@
+name: news_c15_str
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.3.0
+  dio: ^5.9.0
+  talker_dio_logger: ^4.9.3
+  bloc: ^9.0.0
+  flutter_bloc: ^9.1.1
+  loading_indicator: ^3.1.1
+  loader_overlay: ^5.0.0
+  cached_network_image: ^3.4.1
+  hive_flutter: ^1.1.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.5.3
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
